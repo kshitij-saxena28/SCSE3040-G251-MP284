@@ -41,22 +41,22 @@ tracking:
   experiment_name: "mp284-tiffin-relay"
   best_run_id: "c2cc891029c24d4682a42e6d48dfba5a"        # the MLflow run id of your v1 model
   registered_model_name: "mp284-delivery-model"
-  champion_version: 1
+  champion_version: 2
 
 monitoring:
   psi:                     # cleaned train.csv vs later.csv, 10 bins
-    distance_km: null
-    tiffins: null
-    handovers: null
-    wait_at_station_min: null
-    rider_age: null
-    temp_c: null
-  most_drifted_feature: null
+    distance_km: 0.0339
+    tiffins: 3.3619
+    handovers: 0.0036
+    wait_at_station_min: 0.0602
+    rider_age: 0.0272
+    temp_c: 0.0469
+  most_drifted_feature: "tiffins"
   mae_by_group:            # v1 on later.csv, per value of route_zone
-    'Central': null
-    'Suburb': null
-    'Old City': null
-  worst_served_group: null
-  mae_v1_on_check: null    # v1 on the last 30% of later.csv (by date)
-  mae_v2_on_check: null    # v2 on the same rows
-  decision: null           # promote or keep
+    'Central': 3.7228
+    'Suburb': 3.6701
+    'Old City': 20.5218
+  worst_served_group: "Old City"
+  mae_v1_on_check: 12.3887    # v1 on the last 30% of later.csv (by date)
+  mae_v2_on_check: 8.7946    # v2 on the same rows
+  decision: "promote"           # promote or keep
